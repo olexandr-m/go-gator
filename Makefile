@@ -6,3 +6,5 @@ go:
 	go run .
 test:
 	go test ./...
+up:
+	goose postgres 'postgres://olexandr:@localhost:5432/gator' up
