@@ -7,4 +7,4 @@ go:
 test:
 	go test ./...
 up:
-	goose postgres 'postgres://olexandr:@localhost:5432/gator' up
+	goose -dir sql/schema postgres 'postgres://olexandr:@localhost:5432/gator' up
